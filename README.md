@@ -48,7 +48,7 @@ See test-data/test-plan.md for every test and its pass rule.
 | Production Assistant | Complete and incomplete records tested. Below-minimum and unpriced-item cases built in, retest pending |
 | Marketing Assistant | Seven-day calendar tested. Refusal on vague input not yet tested |
 | Intake Automation | Tested end to end with form submissions |
-| Front Desk | First version built. Final links still to connect |
+| Front Desk | First version built|
 
 ## What went wrong, and what we learned
 
