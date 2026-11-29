@@ -1,0 +1,11 @@
+Order,Question,Type,Required
+1,Full Name,Short answer,Yes
+2,Phone Number or WhatsApp,Short answer,Yes
+3,Email,Email,Yes
+4,Event Date,Date,Yes
+5,"Event Type (options: Birthday, Wedding, Corporate, Other)",Multiple choice,Yes
+6,Guest Count,Short answer,Yes
+7,Menu Items or Preferences,Short answer,Yes
+8,Dietary Restrictions or Allergies,Paragraph,No
+9,"Delivery or Pickup? If delivery, full address",Paragraph,Yes
+10,Anything else we should know?,Paragraph,No
